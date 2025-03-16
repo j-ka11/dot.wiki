@@ -1,0 +1,8 @@
+- Add 3D model file to res/models
+- Create class
+    - Add header file to include/Object
+        - Extend base class dotGLASS::Object::ArObject
+    - Add source file to src/Object
+        - In constructor:
+            - Set base class variable dotGLASS::Object::ArObject.filepath to 3D model file path in res/models
+            - Call base class function dotGLASS::Object::ArObject.loadAsset()
