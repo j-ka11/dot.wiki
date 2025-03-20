@@ -17,11 +17,8 @@ This page presents the modules used by dot.
 
 ## git submodules
 - dynamically clone another repository into your own
-- cloning - need to follow one of two flows:  
-    1.  1. git clone ~
-        2. git submodule init
-        3. git submodule update
-    2.  1. git clone ~ --recursive-submodules
+- submodules included by dotGLASS:
+    - [OpenGL Mathematics (GLM)](https://github.com/icaven/glm) - C++ mathematics library for graphics software based on the [OpenGL Shading Language (GLSL)](https://www.khronos.org/opengl/wiki/OpenGL_Shading_Language)
 
 ## doxygen
 - added class, file, and namespace command - still need to port generated contents to page and subpage commands
