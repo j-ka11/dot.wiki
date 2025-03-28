@@ -21,6 +21,7 @@ This page presents the modules used by dot.
     - [OpenGL Mathematics (GLM)](https://github.com/icaven/glm) - C++ mathematics library for graphics software based on the [OpenGL Shading Language (GLSL)](https://www.khronos.org/opengl/wiki/OpenGL_Shading_Language)
 
 ## doxygen
-- added class, file, and namespace command - still need to port generated contents to page and subpage commands
-- graphs - html output
-- markdown support
+- documentation generator for various programming languages
+- documents dotGLASS classes, files, and namespaces
+- incomplete implementation of call and caller graph (using [dot tool](https://www.graphviz.org/))
+- still need to deploy documentation dynamically - could use [Github Actions](https://github.com/features/actions)
